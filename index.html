@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kofo’s World</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-step="1">
+
+<!-- Lock Screen -->
+<div id="lock-screen" class="lock-screen">
+  <div class="lock-card">
+    <h2>Welcome to Kofo’s World 💖</h2>
+    <p>Hint: your name</p>
+    <input id="passwordInput" type="text" placeholder="Enter password">
+    <button onclick="checkPassword()">Enter</button>
+    <p id="error"></p>
+  </div>
+</div>
+
+<!-- Main Card -->
+<div class="card">
+  <img src="kofo.jpg" class="portrait">
+  <h1 class="romantic-name">Kofo’s World 💖</h1>
+  <p>Welcome to a space built with love, for you. Take a deep breath and step inside.</p>
+  <button class="button" onclick="startJourney()">Enter the Garden</button>
+</div>
+
+<audio id="music" src="music.mp3" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
